@@ -73,7 +73,7 @@ further defined and clarified by project maintainers.
 ### Enforcement
 
 Instances of abusive, harassing, or otherwise, an unacceptable behavior may be
-reported by contacting the project team at [danfma@gmail.com, Felipe.h.j.costa@gmail.com]. All
+reported by contacting the project team at [danfma@gmail.com, felipe.h.j.costa@gmail.com]. All
 complaints will be reviewed and investigated and will result in a response that
 is deemed necessary and appropriate to the circumstances. The project team is
 obligated to maintain confidentiality with regard to the reporter of an incident.
